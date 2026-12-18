@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Nib mark (mono)</title>
+<mask id="bg03" maskUnits="userSpaceOnUse" x="-64" y="-64" width="640" height="640"><rect x="-64" y="-64" width="640" height="640" fill="#fff"/><circle cx="256" cy="256" r="19" fill="#000"/><line x1="256" y1="256" x2="256" y2="462" stroke="#000" stroke-width="7" stroke-linecap="butt"/><line x1="256" y1="256" x2="204" y2="196" stroke="#000" stroke-width="8" stroke-linecap="round"/><line x1="204" y1="196" x2="278" y2="146" stroke="#000" stroke-width="8" stroke-linecap="round"/><line x1="278" y1="146" x2="318" y2="212" stroke="#000" stroke-width="8" stroke-linecap="round"/><line x1="318" y1="212" x2="256" y2="256" stroke="#000" stroke-width="8" stroke-linecap="round"/><line x1="204" y1="196" x2="318" y2="212" stroke="#000" stroke-width="8" stroke-linecap="round"/><circle cx="204" cy="196" r="13" fill="#000"/><circle cx="278" cy="146" r="13" fill="#000"/><circle cx="318" cy="212" r="13" fill="#000"/></mask>
+<path d="M190,36 H322 V74 C322,90 352,94 358,112 C366,150 368,200 362,236 C354,300 292,372 256,454 C220,372 158,300 150,236 C144,200 146,150 154,112 C160,94 190,90 190,74 Z" fill="#000000" mask="url(#bg03)"/>
+<circle cx="256" cy="486" r="16" fill="#000000"/>
+</svg>
